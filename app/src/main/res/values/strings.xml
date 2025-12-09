@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">Star Wars App</string>
+
+    <string name="film_detail_back">Volver</string>
+
+    <string name="film_detail_episode_title">EPISODIO %1$d • %2$s</string>
+
+    <string name="film_detail_release">Estreno: %1$s</string>
+
+    <string name="film_detail_director">Director: %1$s</string>
+
+    <string name="film_detail_producer">Productor: %1$s</string>
+
+    <string name="film_detail_main_characters_title">PERSONAJES PRINCIPALES:</string>
+
+    <string name="film_detail_character_item">• %1$s</string>
+
+    <string name="film_row_episode">EPISODIO %1$d • %2$s</string>
+
+    <string name="film_row_release">Estreno: %1$s</string>
+
+    <string name="film_row_arrow">→</string>
+
+    <string name="films_list_title">PELÍCULAS</string>
+
+    <string name="films_list_back">←</string>
+
+    <string name="films_list_error">No se pudo cargar la lista de películas.</string>
+
+    <string name="home_title">STAR WARS\nUNIVERSE EXPLORER</string>
+    <string name="home_people">PERSONAJES</string>
+    <string name="home_films">PELÍCULAS</string>
+    <string name="home_planets">PLANETAS</string>
+    <string name="home_starships_vehicles">NAVES / VEHÍCULOS</string>
+    <string name="info_text_format">%1$s: %2$s</string>
+    <string name="people_list_back_arrow">←</string>
+    <string name="people_list_title">PERSONAJES DE STAR WARS</string>
+    <string name="people_list_search_icon">🔍</string>
+    <string name="people_list_search_placeholder">Buscar personaje...</string>
+    <string name="people_list_retry">Reintentar</string>
+    <string name="person_detail_back_arrow">←</string>
+    <string name="person_detail_height_label">Altura</string>
+    <string name="person_detail_weight_label">Peso</string>
+    <string name="person_detail_gender_label">Género</string>
+    <string name="person_detail_homeworld_label">Planeta natal</string>
+
+    <string name="person_detail_films_title">PELÍCULAS:</string>
+    <string name="person_detail_film_item">• %1$s</string>
+
+    <string name="planet_row_climate">Clima: %1$s</string>
+    <string name="planet_row_population">Población: %1$s</string>
+    <string name="planets_list_back_arrow">←</string>
+    <string name="planets_list_title">PLANETAS</string>
+    <string name="planets_list_error">Error al cargar planetas.</string>
+
+    <string name="starship_row_model">Modelo: %1$s</string>
+    <string name="starship_row_manufacturer">Fabricante: %1$s</string>
+
+    <string name="starships_vehicles_back_arrow">←</string>
+    <string name="starships_vehicles_title">NAVES Y VEHÍCULOS</string>
+    <string name="starships_vehicles_section_starships">NAVES</string>
+    <string name="starships_vehicles_section_vehicles">VEHÍCULOS</string>
+    <string name="starships_vehicles_error_default">Error al cargar naves y vehículos.</string>
+    <string name="vehicle_row_model">Modelo: %1$s</string>
+    <string name="vehicle_row_manufacturer">Fabricante: %1$s</string>
+</resources>
